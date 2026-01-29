@@ -1,0 +1,17 @@
+{
+    "123456789012345": {
+        "name": "Runner1",
+        "enabled": true,
+        "description": "1区ランナー"
+    },
+    "123456789012346": {
+        "name": "Runner2",
+        "enabled": true,
+        "description": "2区ランナー"
+    },
+    "123456789012347": {
+        "name": "Runner3",
+        "enabled": false,
+        "description": "予備端末"
+    }
+}
